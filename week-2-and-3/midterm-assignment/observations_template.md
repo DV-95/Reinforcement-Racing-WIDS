@@ -21,6 +21,7 @@
 3. What happened as epsilon decreased?
 4. Did changing alpha, gamma or epsilon decay affect the results?
 5. Were results consistent across different random seeds?
+6. Write in your own words : difference between Q learning and SARSA, and which is better in what kind of situation?
 
 ## Screenshot
 
